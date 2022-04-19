@@ -21,7 +21,7 @@ Go code with `GOPATH`](https://golang.org/doc/gopath_code.html#GOPATH).
 
 ## Check the value of `GOPATH`
 
-First, it's useful to quickly check that you are using the right `GOPATH`. Two commands report the `GOPATH` value used by the VS Code Go extension: (1) [`Go: Current GOPATH`](commands.md#go-current-gopath), or (2) [`Go: Locate Configured Go Tools`](commands.md#go-locate-configured-go-tools). Use either of these commands to check which `GOPATH` the extension is using.
+First, it's useful to quickly check that you are using the right `GOPATH`. Two commands report the `GOPATH` value used by the VS Code Go extension: (1) [`Go: Current GOPATH`](commands#go-current-gopath), or (2) [`Go: Locate Configured Go Tools`](commands#go-locate-configured-go-tools). Use either of these commands to check which `GOPATH` the extension is using.
 
 If the `GOPATH` value is incorrect, see the details below on how to configure it.
 
@@ -39,15 +39,15 @@ Still, there are a number of cases in which you might want a more complicated `G
 
 ## Different `GOPATH`s for different projects
 
-Setting [`go.gopath`](settings.md#go.gopath) in your [user settings](https://vscode.readthedocs.io/en/latest/getstarted/settings/) overrides the environment's `GOPATH` value.
+Setting [`go.gopath`](settings#go.gopath) in your [user settings](https://vscode.readthedocs.io/en/latest/getstarted/settings/) overrides the environment's `GOPATH` value.
 
-[Workspace settings](https://vscode.readthedocs.io/en/latest/getstarted/settings/) override user settings, so you can use the [`go.gopath`](settings.md#go.gopath) setting to set different `GOPATH`s for different projects. A `GOPATH` can also contain multiple directories, so this setting is not necessary to achieve this behavior.
+[Workspace settings](https://vscode.readthedocs.io/en/latest/getstarted/settings/) override user settings, so you can use the [`go.gopath`](settings#go.gopath) setting to set different `GOPATH`s for different projects. A `GOPATH` can also contain multiple directories, so this setting is not necessary to achieve this behavior.
 
 ## Automatically inferring your `GOPATH`
 
 **NOTE: This feature only works in `GOPATH` mode, not in module mode.**
 
-The [`go.inferGopath`](settings.md#go.inferGopath) setting overrides the [`go.gopath`](settings.md#go.gopath) setting. If you set [`go.inferGopath`](settings.md#go.inferGopath) to `true`, the extension will try to infer your `GOPATH` based on the workspace opened in VS Code. This is done by searching for a `src` directory in your workspace. The parent of this `src` directory is then added to your [global `GOPATH`](#setting-gopath) (`go env GOPATH`).
+The [`go.inferGopath`](settings#go.inferGopath) setting overrides the [`go.gopath`](settings#go.gopath) setting. If you set [`go.inferGopath`](settings#go.inferGopath) to `true`, the extension will try to infer your `GOPATH` based on the workspace opened in VS Code. This is done by searching for a `src` directory in your workspace. The parent of this `src` directory is then added to your [global `GOPATH`](#setting-gopath) (`go env GOPATH`).
 
 For example, say your global `GOPATH` is `$HOME/go`, but you are working in a repository with the following structure.
 
@@ -58,7 +58,7 @@ foo/
         └── main.go
 ```
 
-If you open the `foo` directory as your workspace root in VS Code, [`"go.inferGopath"`](settings.md#go.inferGopath) will set your `GOPATH` to `$HOME/go:/path/to/foo/bar`.
+If you open the `foo` directory as your workspace root in VS Code, [`"go.inferGopath"`](settings#go.inferGopath) will set your `GOPATH` to `$HOME/go:/path/to/foo/bar`.
 
 This setting is useful because it allows you to avoid setting the `GOPATH` in the workspace settings of each of your projects.
 
@@ -78,8 +78,8 @@ If you switch frequently between `GOPATH`s, you may find that the extension prom
 
 Before Go 1.11, the `go get` command installed tools and their source code to your `GOPATH`. Because this extension uses a lot of different tools, this causes clutter in your `GOPATH`. If you wish to reduce this clutter, you can have the extension install tools to a different location. This also addresses the issue described above, when switching `GOPATHs` forces you to reinstall Go tools.
 
-This can be done by setting [`"go.toolsGopath"`](settings.md#go.toolsGopath) to an alternate path, only for tool installations. After you configure this setting, be sure to run the [`Go: Install/Update Tools`](commands.md#go-installupdate-tools) command so that the Go tools get installed to the provided location.
+This can be done by setting [`"go.toolsGopath"`](settings#go.toolsGopath) to an alternate path, only for tool installations. After you configure this setting, be sure to run the [`Go: Install/Update Tools`](commands#go-installupdate-tools) command so that the Go tools get installed to the provided location.
 
-The extension will fall back to your existing `GOPATH` if tools are not found in the [`go.toolsGopath`](settings.md#go.toolsGopath) directory.
+The extension will fall back to your existing `GOPATH` if tools are not found in the [`go.toolsGopath`](settings#go.toolsGopath) directory.
 
 [Go modules]: https://go.dev/blog/using-go-modules

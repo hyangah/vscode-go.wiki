@@ -32,7 +32,7 @@ need to use the legacy debug adapter (e.g. remote debugging). This document expl
 [Delve] (`dlv`) should be installed by default when you install this extension.
 You may need to update `dlv` to the latest version to support the latest version
 of Go. To install or update `dlv`, open the [Command Palette][]
-(Windows/Linux: Ctrl+Shift+P; OSX: Shift+Command+P), select [`Go: Install/Update Tools`](settings.md#go-installupdate-tools), and select [`dlv`](tools.md#dlv).
+(Windows/Linux: Ctrl+Shift+P; OSX: Shift+Command+P), select [`Go: Install/Update Tools`](settings#go-installupdate-tools), and select [`dlv`](tools#dlv).
 
 ## Selecting `legacy` debug adapter
 
@@ -55,10 +55,10 @@ For debugging using the new debug adapter (default, `"dlv-dap"` mode), please se
 
 You may not need to configure any settings to start debugging your programs, but you should be aware that the debugger looks at the following settings.
 
-* Related to [`GOPATH`](gopath.md):
-  * [`go.gopath`](settings.md#go.gopath)
-  * [`go.inferGopath`](settings.md#go.inferGopath)
-* [`go.delveConfig`](settings.md#go.delveConfig)
+* Related to [`GOPATH`](gopath):
+  * [`go.gopath`](settings#go.gopath)
+  * [`go.inferGopath`](settings#go.inferGopath)
+* [`go.delveConfig`](settings#go.delveConfig)
   * `apiVersion`: Controls the version of the Delve API used (default: `2`).
   * `dlvLoadConfig`: The configuration passed to Delve, which controls how variables are shown in the Debug pane. Not applicable when `apiVersion` is 1.
     * `maxStringLen`: Maximum number of bytes read from a string (default: `64`).
@@ -353,7 +353,7 @@ Start by taking a quick glance at the [common issues](#common-issues) described 
 
 ### Update Delve
 
-If the problem persists, it's time to start troubleshooting. A good first step is to make sure that you are working with the latest version of Delve. You can do this by running the [`Go: Install/Update Tools`](settings.md#go-installupdate-tools) command and selecting [`dlv`](tools.md#dlv).
+If the problem persists, it's time to start troubleshooting. A good first step is to make sure that you are working with the latest version of Delve. You can do this by running the [`Go: Install/Update Tools`](settings#go-installupdate-tools) command and selecting [`dlv`](tools#dlv).
 
 ### Check your [launch configuration](#launch-configurations)
 
@@ -365,7 +365,7 @@ Also, check the version of the Delve API used in your [launch configuration](#la
 
 ### Check for multiple versions of Delve
 
-You might have multiple different versions of [`dlv`](tools.md#dlv) installed, and VS Code Go could be using a wrong or old version. Run the [`Go: Locate Configured Go Tools`](settings.md#go-locate-configured-go-tools) command and see where VS Code Go has found `dlv` on your machine. You can try running `which dlv` to see which version of `dlv` you are using on the [command-line](https://github.com/go-delve/delve/tree/master/Documentation/cli).
+You might have multiple different versions of [`dlv`](tools#dlv) installed, and VS Code Go could be using a wrong or old version. Run the [`Go: Locate Configured Go Tools`](settings#go-locate-configured-go-tools) command and see where VS Code Go has found `dlv` on your machine. You can try running `which dlv` to see which version of `dlv` you are using on the [command-line](https://github.com/go-delve/delve/tree/master/Documentation/cli).
 
 To fix the issue, simply delete the version of `dlv` used by the Go extension. Note that the extension first searches for binaries in your `$GOPATH/bin` and then looks on your `$PATH`.
 
@@ -377,7 +377,7 @@ If you notice `Unverified breakpoints` or missing variables, ensure that your bi
 
 ### Check your `GOPATH`
 
-Make sure that the debugger is using the right [`GOPATH`](gopath.md). This is probably the issue if you see `Cannot find package ".." in any of ...` errors. Read more about configuring your [GOPATH](gopath.md) or [file an issue report](https://github.com/golang/vscode-go/issues/new/choose).
+Make sure that the debugger is using the right [`GOPATH`](gopath). This is probably the issue if you see `Cannot find package ".." in any of ...` errors. Read more about configuring your [GOPATH](gopath) or [file an issue report](https://github.com/golang/vscode-go/issues/new/choose).
 
 **As a work-around**, add the correct `GOPATH` as an environment variable in the `env` property in the `launch.json` file.
 
@@ -396,7 +396,7 @@ With `"trace": "log"`, you will see the actual call being made to `dlv`. To aid 
 
 ### **Optional**: Debug the debugger
 
-This is not a required step, but if you want to continue digging deeper, you can, in fact, debug the debugger. The code for the debugger can be found in the [debug adapter module](../src/debugAdapter). See our [contribution guide](contributing.md) to learn how to [run](contributing.md#run) and [sideload](contributing.md#sideload) the Go extension.
+This is not a required step, but if you want to continue digging deeper, you can, in fact, debug the debugger. The code for the debugger can be found in the [debug adapter module](../src/debugAdapter). See our [contribution guide](contributing) to learn how to [run](contributing#run) and [sideload](contributing#sideload) the Go extension.
 
 ### Ask for help
 

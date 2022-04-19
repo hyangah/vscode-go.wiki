@@ -68,7 +68,7 @@ Jump to or peek a symbol's declaration.
 
 Find or go to the references of a symbol.
 
-This feature is not available if you are using Go modules **without** [`gopls`](gopls.md), the Go language server.
+This feature is not available if you are using Go modules **without** [`gopls`](gopls), the Go language server.
 
 <div style="text-align: center;"><img src="images/findallreferences.gif" alt="Find references using the context menu" style="width: 75%"> </div>
 
@@ -76,7 +76,7 @@ This feature is not available if you are using Go modules **without** [`gopls`](
 
 Find the concrete types that implement a given interface.
 
-This feature is not available if you are using Go modules **without** [`gopls`](gopls.md), the Go language server.
+This feature is not available if you are using Go modules **without** [`gopls`](gopls), the Go language server.
 
 <div style="text-align: center;"><img src="images/implementations.gif" alt="Go to implementations for Server that implements http.Handler and then finds all implementations of http.Handler in the workspace" style="width: 75%"> </div>
 
@@ -100,7 +100,7 @@ See all the symbols in the current file in the VS Code's [Outline view](https://
 
 ### Toggle between code and tests
 
-Quickly toggle between a file and its corresponding test file by using the [`Go: Toggle Test File`](commands.md#go-toggle-test-file) command.
+Quickly toggle between a file and its corresponding test file by using the [`Go: Toggle Test File`](commands#go-toggle-test-file) command.
 
 <div style="text-align: center;"><img src="images/toggletestfile.gif" alt="Toggle between reverse.go and reverse_test.go" style="width: 75%"> </div>
 
@@ -135,7 +135,7 @@ When organizing imports, the imported packages are grouped in the default `goimp
 
 #### Add import
 
-The extension organizes imports automatically and can add missing imports if the package is present in your module cache already. However, you can also manually add a new import to your file through the [`Go: Add Import`](commands.md#go-add-import) command. Available packages are offered from module cache (or from your `GOPATH` in GOPATH mode).
+The extension organizes imports automatically and can add missing imports if the package is present in your module cache already. However, you can also manually add a new import to your file through the [`Go: Add Import`](commands#go-add-import) command. Available packages are offered from module cache (or from your `GOPATH` in GOPATH mode).
 
 <div style="text-align: center;"><img src="images/addimport.gif" alt="Add byte import to Go file" style="width: 75%"> </div>
 
@@ -145,7 +145,7 @@ Rename all occurrences of a symbol in your workspace.
 
 **Note**: For undo after rename to work on Windows, you need to have `diff` tool on your `PATH`.
 
-This feature is not available if you are using Go modules **without** [`gopls`](gopls.md), the Go language server.
+This feature is not available if you are using Go modules **without** [`gopls`](gopls), the Go language server.
 
 <div style="text-align: center;"><img src="images/rename.gif" alt="Rename an exported variable in Go workspace" style="width: 75%"> </div>
 
@@ -162,51 +162,51 @@ For known issues with this feature see [golang/go#37170](https://github.com/gola
 
 ### Add or remove struct tags
 
-Use the [`Go: Add Tags to Struct Fields`](commands.md#go-add-tags-to-struct-fields) command to automatically generate or remove [tags](https://pkg.go.dev/reflect?tab=doc#StructTag) for your struct. This feature is provided by the [`gomodifytags`](tools.md#gomodifytags) tool.
+Use the [`Go: Add Tags to Struct Fields`](commands#go-add-tags-to-struct-fields) command to automatically generate or remove [tags](https://pkg.go.dev/reflect?tab=doc#StructTag) for your struct. This feature is provided by the [`gomodifytags`](tools#gomodifytags) tool.
 
 <div style="text-align: center;"><img src="images/addtagstostructfields.gif" alt="Add tags to struct fields" style="width: 75%"> </div>
 
 ### Generate interface implementation
 
-Use the [`Go: Generate Interface Stubs`](commands.md#go-generate-interface-stubs) command to automatically generate method stubs for a given interface. This feature is provided by the [`impl`](tools.md#impl) tool.
+Use the [`Go: Generate Interface Stubs`](commands#go-generate-interface-stubs) command to automatically generate method stubs for a given interface. This feature is provided by the [`impl`](tools#impl) tool.
 
 <div style="text-align: center;"><img src="images/generateinterfaceimplementation.gif" alt="Generate functions to implement an interface" style="width: 75%"> </div>
 
 ### Generate unit tests
 
-Easily generate unit tests for your project by running one of the [`Go: Generate Unit Tests for ...`](commands.md#go-generate-unit-tests-for-file) commands. This can be done at a function, file, or package level. This feature is provided by the [`gotests`](tools.md#gotests) tool.
+Easily generate unit tests for your project by running one of the [`Go: Generate Unit Tests for ...`](commands#go-generate-unit-tests-for-file) commands. This can be done at a function, file, or package level. This feature is provided by the [`gotests`](tools#gotests) tool.
 
 <div style="text-align: center;"><img src="images/generateunittestsforfunction.gif" alt="Generate unit tests for a function" style="width: 75%"> </div>
 
 ### Fill struct literals
 
-Use the [`Go: Fill struct`](commands.md#fill-struct) command to automatically fill a struct literal with its default values.
+Use the [`Go: Fill struct`](commands#fill-struct) command to automatically fill a struct literal with its default values.
 
 <div style="text-align: center;"><img src="images/fillstructliterals.gif" alt="Fill struct literals" style="width: 75%"> </div>
 
 ## Diagnostics
 
-Learn more about [diagnostic errors](tools.md#diagnostics).
+Learn more about [diagnostic errors](tools#diagnostics).
 
 ### Build errors
 
-Build errors can be shown as you type or on save. Configure this behavior through the [`"go.buildOnSave"`](settings.md#go.buildOnSave) setting.
+Build errors can be shown as you type or on save. Configure this behavior through the [`"go.buildOnSave"`](settings#go.buildOnSave) setting.
 
-By default, code is compiled using the `go` command (`go build`), but build errors as you type are provided by the [`gotype-live`](tools.md#diagnostics) tool.
+By default, code is compiled using the `go` command (`go build`), but build errors as you type are provided by the [`gotype-live`](tools#diagnostics) tool.
 
 ### Vet errors
 
-Vet errors can be shown on save. The vet-on-save behavior can also be configured through the [`"go.vetOnSave"`](settings.md#go.vetOnSave) setting.
+Vet errors can be shown on save. The vet-on-save behavior can also be configured through the [`"go.vetOnSave"`](settings#go.vetOnSave) setting.
 
 The vet tool used is the one provided by the `go` command: [`go vet`](https://golang.org/cmd/vet/).
 
 ### Lint errors
 
-Much like vet errors, lint errors can also be shown on save. This behavior is configurable through the [`"go.lintOnSave"`](settings.md#go.lintOnSave) setting.
+Much like vet errors, lint errors can also be shown on save. This behavior is configurable through the [`"go.lintOnSave"`](settings#go.lintOnSave) setting.
 
-The default lint tool is [`staticcheck`]. However, custom lint tools can be easily used instead by configuring the [`"go.lintTool"`](settings.md#go.lintTool) setting. [`golint`], [`golangci-lint`], and [`revive`] are also supported.
+The default lint tool is [`staticcheck`]. However, custom lint tools can be easily used instead by configuring the [`"go.lintTool"`](settings#go.lintTool) setting. [`golint`], [`golangci-lint`], and [`revive`] are also supported.
 
-For a complete overview of linter options, see the [documentation for diagnostic tools](tools.md#diagnostics).
+For a complete overview of linter options, see the [documentation for diagnostic tools](tools#diagnostics).
 
 ## Run and test in the editor
 
@@ -214,29 +214,29 @@ For a complete overview of linter options, see the [documentation for diagnostic
 
 To run your code without debugging, use the keyboard shortcut `Ctrl+F5` or run the command `Debug: Start without Debugging`. To debug, see [Debugging](#debugging) below.
 
-This command requires you to have a [launch configuration](debugging.md#launch-configuration) in a `launch.json` file. To open or create your `launch.json`, run the `Debug: Open launch.json` command. Use the default `Go: Launch file` configuration.
+This command requires you to have a [launch configuration](debugging#launch-configuration) in a `launch.json` file. To open or create your `launch.json`, run the `Debug: Open launch.json` command. Use the default `Go: Launch file` configuration.
 
 Behind the scenes, the `Debug: Start without Debugging` command calls `go run`. `go run` usually requires the path to the file to run, so your `launch.json` should contain `"program": "${file}"`.
 
 ### Test and benchmark
 
-[Test UI](https://code.visualstudio.com/api/extension-guides/testing) and [Code lenses](https://code.visualstudio.com/blogs/2017/02/12/code-lens-roundup) allow users to easily run tests and benchmarks for a given function, file, package, or workspace. Alternatively, the same functionality is available through a set of commands: [`Go: Test Function At Cursor`](commands.md#go-test-function-at-cursor), [`Go: Test File`](commands.md#go-test-file), [`Go: Test Package`](commands.md#go-test-package), and [`Go: Test All Packages in Workspace`](commands.md#go-test-all-packages-in-workspace).
+[Test UI](https://code.visualstudio.com/api/extension-guides/testing) and [Code lenses](https://code.visualstudio.com/blogs/2017/02/12/code-lens-roundup) allow users to easily run tests and benchmarks for a given function, file, package, or workspace. Alternatively, the same functionality is available through a set of commands: [`Go: Test Function At Cursor`](commands#go-test-function-at-cursor), [`Go: Test File`](commands#go-test-file), [`Go: Test Package`](commands#go-test-package), and [`Go: Test All Packages in Workspace`](commands#go-test-all-packages-in-workspace).
 
 <div style="text-align: center;"><img src="images/testexplorer.gif" alt="Testing UI" style="width: 75%"> </div>
 
 ### Code Coverage
 
-Show code coverage in the editor, either after running a test or on-demand. This can be done via the commands: [`Go: Apply Cover Profile`](commands.md#go-apply-cover-profile) and [`Go: Toggle Test Coverage in Current Package`](commands.md#go-toggle-test-coverage-in-current-package).
+Show code coverage in the editor, either after running a test or on-demand. This can be done via the commands: [`Go: Apply Cover Profile`](commands#go-apply-cover-profile) and [`Go: Toggle Test Coverage in Current Package`](commands#go-toggle-test-coverage-in-current-package).
 
-## [Debugging](debugging.md)
+## [Debugging](debugging)
 
-This extension offers debugging of Go programs. See the [debugging documentation](debugging.md) for more information.
+This extension offers debugging of Go programs. See the [debugging documentation](debugging) for more information.
 
 ## Other
 
 ### Go Playground
 
-Export your current file to the [Go Playground](https://play.golang.org) via the [`Go: Run On Go Playground`](settings.md#go-run-on-go-playground) command. This is useful for quickly creating a piece of sample code.
+Export your current file to the [Go Playground](https://play.golang.org) via the [`Go: Run On Go Playground`](settings#go-run-on-go-playground) command. This is useful for quickly creating a piece of sample code.
 
 [`gopls`]: gopls.md
 [`staticcheck`]: https://staticcheck.io/

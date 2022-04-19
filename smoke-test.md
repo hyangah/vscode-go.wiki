@@ -6,7 +6,7 @@ Before releasing a new version of the extension, please run the following smoke 
 
 First, clone [golang.org/x/example](https://github.com/golang/example). At the time of writing (June 2020), this repository has not changed since 2017. If it has changed since, these steps may not be exactly reproducible and should be adjusted.
 
-For now, we smoke test the extension only in [`GOPATH`](gopath.md) mode.
+For now, we smoke test the extension only in [`GOPATH`](gopath) mode.
 
 If it does not already exist:
 
@@ -22,7 +22,7 @@ git clone https://github.com/golang/example
 cd example
 ```
 
-Next, [build and sideload the modified Go extension](contributing.md#sideload) and open the `example/hello` directory. Open `hello.go`.
+Next, [build and sideload the modified Go extension](contributing#sideload) and open the `example/hello` directory. Open `hello.go`.
 
 ## Test code navigation
 
