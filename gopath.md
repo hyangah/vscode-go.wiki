@@ -1,4 +1,3 @@
-# `GOPATH`
 
 The `GOPATH` environment variable is a fundamental part of writing Go code
 **without** [Go modules]. It specifies the location of your workspace, and it

@@ -1,4 +1,3 @@
-# Advanced topics
 
 This document describes more advanced ways of working with the VS Code Go
 extension.
@@ -34,7 +33,7 @@ version of `go` with one of the following options.
 * (Preferred) Adjust your `PATH` or `Path` environment variable, and *open VS
   Code with the adjusted environment* variable, or
 * Use the Go extension's `"Go: Choose Go Environment"` command that opens a
-  [menu](ui) to change the `go` version, or
+  [menu](UI) to change the `go` version, or
 * Use the `"go.alternateTools"` settings and specify the absolute path to the
   `go` command. `"go.alternateTools": { "go": "/path/to/go/command" }`
 

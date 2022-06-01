@@ -1,4 +1,3 @@
-# Using [VS Code Tasks] with Go
 
 From the [VS Code Tasks] documentation:
 

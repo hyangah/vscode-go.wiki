@@ -1,4 +1,3 @@
-# Debug Adapter
 
 The [Debug Adapter](../src/debugAdapter) runs in a separate Node.js process, which is spawned by VS Code when you debug Go code.
 
@@ -15,7 +14,7 @@ This codebase is currently in flux: We are working on using [`Delve`'s native DA
 
 ## Before you begin
 
-Before you start working on your change, please read the [contribution guidelines](contributing). This document assumes that you are already familiar with the process of [building](contributing#setup), [running](contributing#run), and [sideloading](contributing#sideload) the VS Code Go extension.
+Before you start working on your change, please read the [contribution guidelines](Contributing). This document assumes that you are already familiar with the process of [building](Contributing#setup), [running](Contributing#run), and [sideloading](Contributing#sideload) the VS Code Go extension.
 
 ## Debug only the Debug Adapter
 
