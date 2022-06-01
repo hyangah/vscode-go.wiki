@@ -27,7 +27,5 @@ by turning on [Gopls' `ui.semanticTokens` setting](https://github.com/golang/vsc
   ...
 -->
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/FAQ.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/FAQ.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/FAQ.md) and send a PR.

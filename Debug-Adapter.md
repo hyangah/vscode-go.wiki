@@ -57,7 +57,5 @@ Next, follow these steps:
 8. Start debugging your Go application. Observe that any breakpoints you set in the VS Code and debug adapter codebases will be triggered.
 
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Debug-Adapter.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Debug-Adapter.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Debug-Adapter.md) and send a PR.

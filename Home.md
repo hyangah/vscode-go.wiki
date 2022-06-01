@@ -27,7 +27,5 @@ Please [file a new issue](https://github.com/golang/vscode-go/issues/new/choose)
 * [Advanced Topics](Advanced)
 * [How to Contribute](Contributing)
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Home.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Home.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Home.md) and send a PR.

@@ -76,7 +76,5 @@ We can't diagnose a problem from just a description. When filing an issue, pleas
 
 Once you've collected that information, [file your issue](https://github.com/golang/vscode-go/issues/new/choose).
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Troubleshooting.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Troubleshooting.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Troubleshooting.md) and send a PR.

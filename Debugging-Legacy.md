@@ -457,7 +457,5 @@ This extension does not provide general support for debugging projects containin
 [Command Palette]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
 
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Debugging-Legacy.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Debugging-Legacy.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Debugging-Legacy.md) and send a PR.

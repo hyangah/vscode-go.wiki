@@ -48,7 +48,5 @@ The view displays the go environment variables (`go env`) that are applied to th
 
 It displays required [tools](Tools) and their location/version info, too.
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/UI.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/UI.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/UI.md) and send a PR.

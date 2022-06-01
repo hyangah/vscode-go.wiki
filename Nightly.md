@@ -42,7 +42,5 @@ Pre-releases of the Go extension will be made available on the [Releases page](h
 [Gophers Slack]: https://invite.slack.golangbridge.org/
 
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Nightly.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Nightly.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Nightly.md) and send a PR.

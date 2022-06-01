@@ -141,7 +141,5 @@ It can also be used to provide the [go to definition](features#go-to-definition)
 
 
 ---
-
-*Want to contribute to this wiki?* [✏️](https://github.com/golang/vscode-go/edit/master/docs/Tools.md)
-
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Tools.md)
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Tools.md) and send a PR.
