@@ -79,4 +79,5 @@ You can also try toggling the `"package"` and `"workspace"` configurations for t
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Smoke-Test.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Smoke-Test.md) and send a PR.

@@ -730,4 +730,5 @@ $ dlv dap --listen=:12345 --log --log-output=dap
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Debugging.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Debugging.md) and send a PR.

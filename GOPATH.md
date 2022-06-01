@@ -85,4 +85,5 @@ The extension will fall back to your existing `GOPATH` if tools are not found in
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/GOPATH.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/GOPATH.md) and send a PR.

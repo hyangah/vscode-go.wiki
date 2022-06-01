@@ -458,4 +458,5 @@ This extension does not provide general support for debugging projects containin
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Debugging-Legacy.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Debugging-Legacy.md) and send a PR.

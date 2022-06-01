@@ -43,4 +43,5 @@ Pre-releases of the Go extension will be made available on the [Releases page](h
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Nightly.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Nightly.md) and send a PR.

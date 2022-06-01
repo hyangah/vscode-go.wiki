@@ -48,4 +48,5 @@ The daily release process is automated via a GitHub Action. See [`.github/workfl
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Testing.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Testing.md) and send a PR.

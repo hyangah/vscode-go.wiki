@@ -116,4 +116,5 @@ If you see an "inconsistent vendoring" error, please report it at
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Advanced.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Advanced.md) and send a PR.

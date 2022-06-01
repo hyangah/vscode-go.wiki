@@ -264,4 +264,5 @@ Run go vulncheck.
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Commands.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Commands.md) and send a PR.

@@ -902,4 +902,5 @@ Default: `false`
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Settings.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Settings.md) and send a PR.

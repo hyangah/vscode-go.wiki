@@ -41,4 +41,5 @@ Use the following template to create an issue for release.
 ```
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Release-Plan.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Release-Plan.md) and send a PR.

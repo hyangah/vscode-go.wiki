@@ -245,4 +245,5 @@ Export your current file to the [Go Playground](https://play.golang.org) via the
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Features.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Features.md) and send a PR.

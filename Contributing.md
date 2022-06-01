@@ -205,4 +205,5 @@ To force a re-run of the Kokoro CI,
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Contributing.md)
+
 Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Contributing.md) and send a PR.
