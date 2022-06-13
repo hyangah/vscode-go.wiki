@@ -5,7 +5,7 @@ Before releasing a new version of the extension, please run the following smoke 
 
 First, clone [golang.org/x/example](https://github.com/golang/example). At the time of writing (June 2020), this repository has not changed since 2017. If it has changed since, these steps may not be exactly reproducible and should be adjusted.
 
-For now, we smoke test the extension only in [`GOPATH`](GOPATH) mode.
+For now, we smoke test the extension only in [`GOPATH`](gopath) mode.
 
 If it does not already exist:
 
@@ -78,6 +78,6 @@ You can also try toggling the `"package"` and `"workspace"` configurations for t
 2. Rename `stringutil.Reverse`. `reverse.go` and `reverse_test.go` should be dirtied.
 
 ---
-[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Smoke-Test.md)
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/smoke-test.md)
 
-Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Smoke-Test.md) and send a PR.
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/smoke-test.md) and send a PR.

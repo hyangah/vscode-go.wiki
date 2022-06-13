@@ -33,7 +33,7 @@ version of `go` with one of the following options.
 * (Preferred) Adjust your `PATH` or `Path` environment variable, and *open VS
   Code with the adjusted environment* variable, or
 * Use the Go extension's `"Go: Choose Go Environment"` command that opens a
-  [menu](UI) to change the `go` version, or
+  [menu](ui) to change the `go` version, or
 * Use the `"go.alternateTools"` settings and specify the absolute path to the
   `go` command. `"go.alternateTools": { "go": "/path/to/go/command" }`
 
@@ -115,6 +115,6 @@ If you see an "inconsistent vendoring" error, please report it at
 [Command Palette]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
 
 ---
-[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Advanced.md)
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/advanced.md)
 
-Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Advanced.md) and send a PR.
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/advanced.md) and send a PR.

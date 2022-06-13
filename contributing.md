@@ -1,7 +1,7 @@
 
 We welcome your contributions and thank you for working to improve the Go development experience in VS Code.
 
-This guide will explain the process of setting up your development environment to work on the VS Code Go extension, as well as the process of sending out your change for review. If you're interested in testing the master branch or pre-releases of the extension, please see the [Go Nightly documentation](Nightly).
+This guide will explain the process of setting up your development environment to work on the VS Code Go extension, as well as the process of sending out your change for review. If you're interested in testing the master branch or pre-releases of the extension, please see the [Go Nightly documentation](nightly).
 
 Our canonical Git repository is located at https://go.googlesource.com/vscode-go and https://github.com/golang/vscode-go is a mirror.
 
@@ -33,7 +33,7 @@ by the Go language server ([`gopls`](https://pkg.go.dev/golang.org/x/tools/gopls
 This extension communicates with `gopls` using [vscode LSP client library](https://github.com/microsoft/vscode-languageserver-node) from [`language/goLanguageServer.ts`](https://github.com/golang/vscode-go/tree/master/src/language).
 
 For extending the language features or fixing bugs, please follow `gopls`'s
-[contribution guide](https://github.com/golang/tools/blob/master/gopls/doc/Contributing.md).
+[contribution guide](https://github.com/golang/tools/blob/master/gopls/doc/contributing.md).
 
 ### Debug Adapter (`dlv dap`)
 
@@ -61,8 +61,6 @@ The debugging feature documentation has a dedicated section for tips for develop
     npm ci
     code .
     ```
-
-3) Make sure the `window.openFoldersInNewWindow` setting is not `"on"`.
 
 #### Lint
 
@@ -204,6 +202,6 @@ To force a re-run of the Kokoro CI,
 [Gophers Slack]: https://invite.slack.golangbridge.org/
 
 ---
-[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Contributing.md)
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/contributing.md)
 
-Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Contributing.md) and send a PR.
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/contributing.md) and send a PR.

@@ -40,13 +40,13 @@ This is the workflow triggered for every PR and commit made to our mirror reposi
 [`.github/workflows/test-smoke.yml`](../.github/workflows/test-smoke.yml)
 define the GitHub Actions-based CI workflow.
 
-### [Nightly Release](Nightly)
+### [Nightly Release](nightly)
 
-A new version of the [Go Nightly](Nightly) extension, based on the current `master` branch, is released at least once a day between Monday and Thursday. Learn more in the [Go Nightly documentation](Nightly).
+A new version of the [Go Nightly](nightly) extension, based on the current `master` branch, is released at least once a day between Monday and Thursday. Learn more in the [Go Nightly documentation](nightly).
 
 The daily release process is automated via a GitHub Action. See [`.github/workflows/release.yml`](../.github/workflows/release.yml) and [`build/all.bash`](../build/all.bash).
 
 ---
-[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Testing.md)
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/testing.md)
 
-Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Testing.md) and send a PR.
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/testing.md) and send a PR.

@@ -9,6 +9,6 @@ used as map keys, as the extension host may provide different objects for the
 same test. Therefore, if we want to use `TestItem`s as a map key, we must use
 their ID instead.
 ---
-[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/Test-Explorer.md)
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/test-explorer.md)
 
-Update [the source](https://github.com/golang/vscode-go/edit/master/docs/Test-Explorer.md) and send a PR.
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/test-explorer.md) and send a PR.
