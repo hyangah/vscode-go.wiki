@@ -82,6 +82,7 @@ Learn more by reading the [VS Code Tasks] documentation.
 
 [VS Code Tasks]: https://code.visualstudio.com/docs/editor/tasks
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/tasks.md)
 

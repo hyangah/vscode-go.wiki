@@ -83,6 +83,7 @@ The extension will fall back to your existing `GOPATH` if tools are not found in
 
 [Go modules]: https://go.dev/blog/using-go-modules
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/gopath.md)
 

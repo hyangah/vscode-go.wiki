@@ -47,6 +47,7 @@ More information about [using Go modules](https://go.dev/blog/using-go-modules )
 The view displays the go environment variables (`go env`) that are applied to the file open in the editor. You can customize the list by "Go: Edit Workspace" command (pencil icon), and update modifiable environment variables through this view.
 
 It displays required [tools](tools) and their location/version info, too.
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/ui.md)
 

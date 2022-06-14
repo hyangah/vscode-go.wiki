@@ -728,6 +728,7 @@ $ dlv dap --listen=:12345 --log --log-output=dap
 [snippets]: https://code.visualstudio.com/docs/editor/userdefinedsnippets
 [Command Palette]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/debugging.md)
 

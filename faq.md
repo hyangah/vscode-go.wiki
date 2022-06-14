@@ -67,6 +67,7 @@ the situation without interrupting existing users.
   * What is the extension's Go version support policy?
   ...
 -->
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/faq.md)
 

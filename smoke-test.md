@@ -77,6 +77,7 @@ You can also try toggling the `"package"` and `"workspace"` configurations for t
 
 2. Rename `stringutil.Reverse`. `reverse.go` and `reverse_test.go` should be dirtied.
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/smoke-test.md)
 

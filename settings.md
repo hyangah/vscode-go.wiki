@@ -900,6 +900,7 @@ Default: `false`
 Default: `false`
 
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/settings.md)
 

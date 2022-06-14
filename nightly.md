@@ -41,6 +41,7 @@ Pre-releases of the Go extension will be made available on the [Releases page](h
 [filing an issue]: https://github.com/golang/vscode-go/issues/new/choose
 [Gophers Slack]: https://invite.slack.golangbridge.org/
 
+
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/nightly.md)
 
