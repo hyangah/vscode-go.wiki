@@ -113,7 +113,7 @@ It can also be used to provide the [go to definition](features#go-to-definition)
 
 * [`gogetdoc`], [`godef`], [`godoc`]: these are documentation tools used for the [go to definition](features#go-to-definition), [signature help](features#signature-help), and [quick info on hover](features#quick-info-on-hover) in the legacy mode. [`guru`](#guru) can also be used, but only for the [go to definition](features#go-to-definition) behavior. Configure this via the [`"go.docsTool"`](settings#go.docsTool) setting.
 
-* [`goimports`], [`gofmt`]: Formatting tools are used by the [formatting and import organization](features#format-and-organize-imports) features. [`goreturns`] is used by default in the legacy mode. It formats the file according to the industry standard [`gofmt`] style, organizes imports, and fills in default return values for functions. Other tools can be used for formatting instead; this can be configured with the [`"go.go.formatTool"`](settings#formatTool) setting.
+* [`goimports`], [`gofmt`]: Formatting tools are used by the [formatting and import organization](features#format-and-organize-imports) features. [`goreturns`] is used by default in the legacy mode. It formats the file according to the industry standard [`gofmt`] style, organizes imports, and fills in default return values for functions. Other tools can be used for formatting instead; this can be configured with the [`"go.formatTool"`](settings#formatTool) setting.
 
   * [`gofmt`] only formats the file, without import organization or filling in return values
   * [`goformat`] is a configurable version of [`gofmt`]
